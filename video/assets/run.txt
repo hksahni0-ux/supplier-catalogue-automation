@@ -1,0 +1,16 @@
+copy: nvidia/nemotron-3.5-super-vl-120b-a12b
+
+== burt-corner-sofa.yaml
+   Burt Corner Sofa (fiera-collection-043) base price 1650, 768 combinations, 3 images
+   flags: 0 errors, 4 warnings, 5 info
+   output: /Users/mac/Documents/FCI/output/fiera-collection-043  (see report.md)
+
+== richard-double-bed.yaml
+   Richard Double Bed (cattelan-italia-889) base price 4121, 2340 combinations, 6 images
+   flags: 0 errors, 2 warnings, 6 info
+   output: /Users/mac/Documents/FCI/output/cattelan-italia-889  (see report.md)
+
+== thomas-double-bed.yaml
+   Thomas Double Bed (cattelan-italia-806) base price 4002, 560 combinations, 7 images
+   flags: 0 errors, 0 warnings, 1 info
+   output: /Users/mac/Documents/FCI/output/cattelan-italia-806  (see report.md)
